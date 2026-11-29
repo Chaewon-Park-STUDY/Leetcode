@@ -9,7 +9,7 @@ class Solution:
         path = []
 
         def dfs(start, remain):
-            if remain == 0:
+            if remain == 0: #target에 도달
                 answer.append(path[:])  # 복사본 저장
                 return
             for i in range(start, len(candidates)):
