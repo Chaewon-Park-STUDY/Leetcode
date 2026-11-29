@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0015-3sum) |
+| [0039-combination-sum](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0039-combination-sum) |
 | [0053-maximum-subarray](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0053-maximum-subarray) |
 | [0128-longest-consecutive-sequence](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0198-house-robber](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0198-house-robber) |
@@ -111,4 +112,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0191-number-of-1-bits) |
+## Backtracking
+|  |
+| ------- |
+| [0039-combination-sum](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0039-combination-sum) |
 <!---LeetCode Topics End-->
