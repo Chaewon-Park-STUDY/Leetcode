@@ -23,7 +23,7 @@ class Solution:
         while list2:#list2에 아직 원소가 남아있을 경우 전부 push
             answer.append(list2.val)
             list2=list2.next
-        head=None #빈 리스트인경우 None반환 위함
+        head=None #빈 리스트이면  None반환 + 시작이 빈 list
         for elem in answer[::-1]:
             head=ListNode(elem,head)
         return head
