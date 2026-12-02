@@ -4,24 +4,22 @@
 #         self.val = val
 #         self.next = next
 
-#풀이2)  answer 리스트 대신 변수로 두기
+#풀이2)  answer 리스트 대신 노드 간 연결
+#Time:O(m+n),Space:O(1) 공간복잡도를 줄일 수 있다는 것이 핵심
 class Solution:
     def mergeTwoLists(self, list1: ListNode | None, list2: ListNode | None) -> ListNode | None:
-        initial=ListNode()
-        move=initial
+        initial=ListNode() #고정
+        move=initial #이동
         while list1 and list2:
             if list1.val<=list2.val:
-                move.next=list1
+                move.next=list1 #list1 연결
                 list1=list1.next #그다음 노드로 넘어감
             else:
-                move.next=list2
+                move.next=list2 #list2 연결
                 list2=list2.next
-            move=move.next
-        move.next = list1 or list2 
+            move=move.next # 결과의 마지막 노드로 이동
+        move.next = list1 or list2 # 남은 리스트를 통째로 연결
         return initial.next
-
-
-
 
 
 # # 풀이1) (다른 풀이 더 고민 예정)
