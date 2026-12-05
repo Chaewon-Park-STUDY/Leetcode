@@ -1,3 +1,17 @@
+class Solution:
+    def findMin(self, nums: list[int]) -> int:
+        left, right = 0, len(nums)-1
+        while left<right:
+            mid=(left+right)//2
+            if nums[mid]>nums[right]:
+                left=mid+1
+            else:
+                right=mid
+        return nums[left]
+
+
+
+
 # 풀이2) 투 포인터 방식 - right는 마지막 값에 고정하고 left만 이동
 # 마지막 값보다 작아지는 첫 위치 = rotate지점 = 최솟값
 # Time: O(n) (아직 O(log n) 조건은 만족 못 함)
