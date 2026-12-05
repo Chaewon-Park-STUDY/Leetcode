@@ -5,7 +5,7 @@ class Solution:
     def findMin(self, nums: list[int]) -> int:
         left, right = 0, len(nums)-1
         while left<right:
-            if nums[left]<nums[right]: #리뷰 피드백 후 수정 (최솟값 찾았을 시 즉시 반환)
+            if nums[left]<nums[right]: #리뷰 피드백 후 수정 (구간 정렬시 최솟값이 첫번째 원소이므로 즉시 반환)
                 return nums[left]
             mid=(left+right)//2
             if nums[mid]>nums[right]:
