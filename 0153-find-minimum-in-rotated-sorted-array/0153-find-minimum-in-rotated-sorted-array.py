@@ -1,7 +1,10 @@
+
+#2번째 풀이:투인터 방식 
+#right는 고정하고 왼쪽만 이동
 class Solution:
     def findMin(self, nums: list[int]) -> int:
         left,right=0,-1
-        while nums[left]>nums[right]:
+        while nums[left]>nums[right]: #처음으로 오름차순이 되기 전까지
             left+=1
         return nums[left]
 
