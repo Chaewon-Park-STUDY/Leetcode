@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0015-3sum) |
 | [0039-combination-sum](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0039-combination-sum) |
+| [0049-group-anagrams](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0053-maximum-subarray) |
 | [0079-word-search](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0079-word-search) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0014-longest-common-prefix) |
+| [0049-group-anagrams](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0049-group-anagrams) |
 | [0079-word-search](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0091-decode-ways) |
 | [0125-valid-palindrome](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0125-valid-palindrome) |
@@ -40,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0242-valid-anagram) |
@@ -48,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0015-3sum) |
+| [0049-group-anagrams](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0347-top-k-frequent-elements) |
