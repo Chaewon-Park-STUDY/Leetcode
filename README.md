@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0079-word-search) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0128-longest-consecutive-sequence) |
+| [0139-word-break](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0139-word-break) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0198-house-robber](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0198-house-robber) |
 | [0217-contains-duplicate](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0217-contains-duplicate) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0091-decode-ways) |
 | [0125-valid-palindrome](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0125-valid-palindrome) |
+| [0139-word-break](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0139-word-break) |
 | [0208-implement-trie-prefix-tree](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0242-valid-anagram) |
 | [0709-to-lower-case](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0709-to-lower-case) |
@@ -39,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0014-longest-common-prefix) |
+| [0139-word-break](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0139-word-break) |
 | [0208-implement-trie-prefix-tree](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0208-implement-trie-prefix-tree) |
 ## Hash Table
 |  |
@@ -46,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0128-longest-consecutive-sequence) |
+| [0139-word-break](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0139-word-break) |
 | [0208-implement-trie-prefix-tree](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0208-implement-trie-prefix-tree) |
 | [0217-contains-duplicate](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0242-valid-anagram) |
@@ -91,12 +95,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0070-climbing-stairs) |
 | [0091-decode-ways](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0091-decode-ways) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0139-word-break](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0322-coin-change) |
 ## Memoization
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0139-word-break) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -165,4 +171,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0208-implement-trie-prefix-tree) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
