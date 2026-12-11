@@ -2,7 +2,7 @@ from collections import defaultdict
 
 class TrieNode:
     def __init__(self):
-        self.children = defaultdict(TrieNode)  # 없는 글자면 새 노드 자동 생성
+        self.children = defaultdict(TrieNode)
         self.is_end = False
 
 class Trie:
@@ -24,8 +24,8 @@ class Trie:
     def search(self, word: str) -> bool:
         def check(node, idx):
             if idx == len(word):
-                return node.is_end  # 여기서 끝나는 단어를 넣은 적 있는지
-            if word[idx] not in node.children:  # 바로 접근하면 defaultdict가 노드를 만들어버림
+                return node.is_end  
+            if word[idx] not in node.children:  
                 return False
             else:
                 return check(node.children[word[idx]], idx + 1)
@@ -35,9 +35,9 @@ class Trie:
     def startsWith(self, prefix: str) -> bool:
         def check(node, idx):
             if idx == len(prefix):
-                return True    # 끝까지 왔으면 이 접두사로 시작하는 단어가 있음
+                return True    
             if prefix[idx] not in node.children:
-                return False   # 중간에 길이 끊김
+                return False  
             else:
                 return check(node.children[prefix[idx]], idx + 1)
         return check(self.root, 0)
