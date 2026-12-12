@@ -1,8 +1,6 @@
 #풀이3) Kadane
 class Solution:
     def maxProfit(self, prices: list[int]) -> int:
-        #문제 풀이 핵심 아이디어
-        # 전역 변수로 profit을 하나 설정하고 max로 갱신, profit=0으로 시작해서 음수가 될 수 없음
         m=len(prices)
         max_val=0
         curr=0
