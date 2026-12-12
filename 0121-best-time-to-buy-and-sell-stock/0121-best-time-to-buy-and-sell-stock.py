@@ -1,4 +1,5 @@
-#풀이3) Kadane
+# 풀이3) Kadane - 전날과의 가격 차를 이어 더한 구간 합의 최댓값 = 최대 이익 (합이 음수가 되면 rest해서 0부터 시작)
+# Time: O(n), Space: O(1)
 class Solution:
     def maxProfit(self, prices: list[int]) -> int:
         m=len(prices)
