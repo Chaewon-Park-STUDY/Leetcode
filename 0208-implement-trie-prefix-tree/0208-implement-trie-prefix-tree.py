@@ -6,6 +6,7 @@ from collections import defaultdict
 class TrieNode:
     def __init__(self):
         self.children = defaultdict(TrieNode)  # 초기에는 없는 글자면 새 노드 자동 생성
+        # ex) # 'a'가 없으면 → 새 TrieNode를 만들어 children['a']에 넣고 반환
         self.is_end = False
 
 class Trie:
@@ -42,11 +43,10 @@ class Trie:
         return node is not None and node.is_end
 
 
-    # 끝까지 내려가기만 하면 True (is_end는 안 봄)
+    # 끝까지 내려가기만 하면 True (is_end는 고려 필요 x)
     def startsWith(self, prefix: str) -> bool:
         node=self.common(prefix)
         return node is not None
-
 
 
 
