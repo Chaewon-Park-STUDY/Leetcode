@@ -24,7 +24,7 @@ class Trie:
 
 
     # 공통함수 구조는 동일
-    def common(self, s):
+    def find_node(self, s):
         node=self.root
         for c in s:
             if c not in node.children: 
@@ -36,13 +36,13 @@ class Trie:
 
     # 끝까지 내려갔고 그 노드에서 끝나는 단어가 있어야 True
     def search(self, word: str) -> bool:
-        node=self.common(word)
+        node=self.find_node(word)
         return node is not None and node.is_end
 
 
     # 끝까지 내려가기만 하면 True (is_end는 고려 필요 x)
     def startsWith(self, prefix: str) -> bool:
-        node=self.common(prefix)
+        node=self.find_node(prefix)
         return node is not None
 
 
