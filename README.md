@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0049-group-anagrams) |
 | [0079-word-search](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0091-decode-ways) |
@@ -175,4 +176,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0139-word-break) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
