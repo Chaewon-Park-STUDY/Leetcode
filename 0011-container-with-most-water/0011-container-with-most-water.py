@@ -1,3 +1,6 @@
+# 풀이1) 투포인터 기법
+# 낮은 쪽을 옮기는 이유: 물 높이는 낮은 막대가 정하기 때문
+# Time: O(n), Space: O(1) - n: height 길이
 class Solution:
     def maxArea(self, height: list[int]) -> int:
         h=len(height)
@@ -12,5 +15,3 @@ class Solution:
             else:
                 right-=1
         return max_area
-
-        
