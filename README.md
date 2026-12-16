@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0125-valid-palindrome) |
 | [0139-word-break](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0139-word-break) |
 | [0208-implement-trie-prefix-tree](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0208-implement-trie-prefix-tree) |
+| [0211-design-add-and-search-words-data-structure](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0242-valid-anagram](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0242-valid-anagram) |
 | [0709-to-lower-case](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0709-to-lower-case) |
 ## Trie
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0139-word-break](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0139-word-break) |
 | [0208-implement-trie-prefix-tree](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0208-implement-trie-prefix-tree) |
+| [0211-design-add-and-search-words-data-structure](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0211-design-add-and-search-words-data-structure) |
 ## Hash Table
 |  |
 | ------- |
@@ -126,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0079-word-search) |
 | [0098-validate-binary-search-tree](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0098-validate-binary-search-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0211-design-add-and-search-words-data-structure](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0211-design-add-and-search-words-data-structure) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -174,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0208-implement-trie-prefix-tree) |
+| [0211-design-add-and-search-words-data-structure](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0211-design-add-and-search-words-data-structure) |
 ## Brute-Force Search
 |  |
 | ------- |
