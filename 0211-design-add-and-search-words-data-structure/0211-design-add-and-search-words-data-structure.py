@@ -1,6 +1,7 @@
-# 풀이1) Trie + 재귀 dfs - addWord는 지난주 Trie의 insert와 동일, search는 '.'을 만나면 모든 자식으로 갈라져서 탐색
-# 저장된 단어 길이를 set에 모아 두고, 찾는 단어 길이가 없으면 탐색 없이 바로 False
-# Time: addWord O(L), search 최악 O(N) / Space: O(N) - L: 단어 길이, N: 저장된 전체 글자 수(노드 수)
+# 풀이1) 지난 주 Trie + 재귀 dfs - addWord는 지난주 Trie의 insert와 동일, search는 '.'을 만나면 모든 자식으로 갈라져서 탐색
+# 지난주와 차이점: 저장된 단어 길이를 set에 모아 두고 search 맨 앞에서 길이부터 확인 -> 같은 길이 단어가 없으면 탐색 없이 바로 False
+# Time: addWord O(L), search 최악 O(N)
+# Space: O(N)
 from collections import defaultdict
 
 class TrieNode:
@@ -35,9 +36,10 @@ class WordDictionary:
                         return True
                 return False                # 어떤 자식으로 가도 실패
             else:
-                if c not in node.children:  # 바로 접근하면 defaultdict가 노드를 만들어버림
+                child=node.children.get(c)  # 없으면 None만 반환, 노드는 안 만듦
+                if child is None:
                     return False
-                return dfs(node.children[c], idx+1)
+                return dfs(child, idx+1)
         return dfs(self.root, 0)
 
 
