@@ -1,5 +1,6 @@
 # 풀이1) 지난 주 Trie + 재귀 dfs - addWord는 지난주 Trie의 insert와 동일, search는 '.'을 만나면 모든 자식으로 갈라져서 탐색
-# 지난주와 차이점: 저장된 단어 길이를 set에 모아 두고 search 맨 앞에서 길이부터 확인 -> 같은 길이 단어가 없으면 탐색 없이 바로 False
+# 지난주와 차이점: 저장된 단어 길이를 set에 모아 두고 search 맨 앞에서 길이부터 확인 
+#-> 길이 비교부터 우선적으로 해서 탐색 없이 바로 False
 # Time: addWord O(L), search 최악 O(N)
 # Space: O(N)
 from collections import defaultdict
@@ -15,7 +16,7 @@ class WordDictionary:
         self.root=TrieNode()
         self.lengths=set()          # 저장된 단어 길이들
 
-    def addWord(self, word: str) -> None:
+    def addWord(self, word: str) -> None: #지난주 insert 메서드와 구조 동일
         self.lengths.add(len(word))
         node=self.root
         for c in word:
