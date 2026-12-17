@@ -38,7 +38,7 @@ class WordDictionary:
             if child is None:
                 return False
             return dfs(child, idx+1)
-        return dfs(self, 0) # 풀이1과 동일, self.root이 아닌 그냥 self
+        return dfs(self, 0) # 풀이1과 동일, self.root이 아닌 그냥 self라는 것만 차이
 
 
 
