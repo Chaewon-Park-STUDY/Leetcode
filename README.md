@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0039-combination-sum) |
 | [0049-group-anagrams](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0054-spiral-matrix) |
 | [0079-word-search](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0079-word-search) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0128-longest-consecutive-sequence) |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0054-spiral-matrix) |
 | [0079-word-search](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0079-word-search) |
 ## Design
 |  |
@@ -201,4 +203,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0300-longest-increasing-subsequence) |
+## Simulation
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
