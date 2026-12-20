@@ -8,8 +8,7 @@ class Solution:
             if bracket in pair:  
                 if not stack or stack[-1]!=pair[bracket]:
                     return False
-                else:
-                    stack.pop()
+                stack.pop()
             else:
                 stack.append(bracket)
         return not stack   #처음에 return True를 했다가 반례-->  "(("
