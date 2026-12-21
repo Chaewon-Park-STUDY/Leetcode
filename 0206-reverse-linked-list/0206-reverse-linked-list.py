@@ -3,8 +3,10 @@
 #     def __init__(self, val=0, next=None):
 #         self.val = val
 #         self.next = next
-# 풀이1) 재귀 - 끝까지 내려갔다가 돌아오면서 화살표 방향을 뒤집음
-# 마지막 노드가 새 head라 그대로 위로 넘겨 받기만 함
+
+
+# 재귀는 recursion depth error문제 있을 수 있기때문에 다른 풀이 고민
+# 풀이1) 재귀 - 끝까지 내려갔다가(ex1에서 마지막 노드 5에 도달하면 방향 전환에서 5.next=4가 되도록)
 # Time: O(n), Space: O(n) - 재귀 호출 스택
 class Solution:
     def reverseList(self, head: Optional[ListNode]) -> Optional[ListNode]:
