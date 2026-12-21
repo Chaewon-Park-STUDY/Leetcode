@@ -4,13 +4,13 @@
 #         self.val = val
 #         self.next = next
 
-# 풀이3) 반복 - 앞에서부터 걸어가면서 화살표를 바로 앞 노드 쪽으로 하나씩 돌림
-# 화살표를 돌리면 다음 노드로 가는 길이 끊겨서 nxt에 미리 기억
-# 끝나면 node는 None, front가 마지막으로 돌린 노드 = 새 head
+# 풀이3) 반복 - 앞에서부터 순회하며 각 노드의 next를 이전 노드로 돌림
+# next를 바꾸면 다음 노드로 가는 링크가 끊기므로 nxt에 미리 저장
+# 순회가 끝나면 front가 원래 마지막 노드 = 새 head
 # Time: O(n), Space: O(1)
 class Solution:
     def reverseList(self, head: Optional[ListNode]) -> Optional[ListNode]:
-        front = None                # 1번 노드는 꼬리가 되니 앞 노드는 None
+        front = None                # 원래 head는 뒤집으면 tail이 되므로 None을 가리켜야 함
         node = head
         while node:
             nxt = node.next
@@ -20,8 +20,8 @@ class Solution:
         return front
 
 
-# 풀이2) 리스트 - 값을 리스트에 모았다가 뒤에서부터 꺼내 기존 노드 val을 덮어씀
-# 노드 연결은 그대로 두고 값만 바꿈
+# 풀이2) 리스트 - 값을 리스트에 모은 뒤 뒤에서부터 꺼내 기존 노드의 val을 덮어씀
+# 노드 연결은 유지하고 값만 교체
 # Time: O(n), Space: O(n) - store
 # class Solution:
 #     def reverseList(self, head: Optional[ListNode]) -> Optional[ListNode]:
@@ -37,16 +37,16 @@ class Solution:
 #         return head
 
 
-# 풀이1) 재귀 - 끝까지 내려갔다가 돌아오면서 화살표 방향을 뒤집음 (ex1: 4로 돌아왔을 때 5.next = 4)
-# 노드가 최대 5000개라 Python 기본 재귀 한도(1000)에 걸릴 수 있어서 반복문 풀이도 고민
+# 풀이1) 재귀 - 끝까지 내려간 뒤 돌아오면서 next 방향을 뒤집음 (ex1: 4로 돌아왔을 때 5.next = 4)
+# 노드가 최대 5000개라 Python 기본 재귀 한도(1000)를 넘을 수 있어 반복 풀이도 작성
 # Time: O(n), Space: O(n) - 재귀 호출 스택
 # class Solution:
 #     def reverseList(self, head: Optional[ListNode]) -> Optional[ListNode]:
 #         def dfs(node):
-#             if not node or not node.next:   # 빈 리스트거나 마지막 노드
+#             if not node or not node.next:   # 빈 리스트 또는 마지막 노드
 #                 return node
 #             new_head = dfs(node.next)
-#             node.next.next = node           # 다음 노드가 나를 가리키게
-#             node.next = None                # 순서 바꾸면 node.next가 None이 돼서 위 줄에서 에러
+#             node.next.next = node           # 다음 노드가 현재 노드를 가리키도록
+#             node.next = None                # 기존 링크 제거, 위 줄보다 먼저 하면 node.next가 None이라 에러
 #             return new_head
 #         return dfs(head)
