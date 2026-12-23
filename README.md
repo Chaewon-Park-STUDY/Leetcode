@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0009-palindrome-number) |
+| [0062-unique-paths](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0070-climbing-stairs) |
 ## Array
 |  |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0053-maximum-subarray) |
+| [0062-unique-paths](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0070-climbing-stairs) |
 | [0091-decode-ways](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0091-decode-ways) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -220,4 +222,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Chaewon-Park-STUDY/Leetcode/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
