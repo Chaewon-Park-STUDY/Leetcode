@@ -1,10 +1,19 @@
+
+
+
+
+
+
+
+
+# 풀이1) DP - path[i][j] = (0,0)에서 (i,j)까지 가는 경로 수
+# 오른쪽, 아래로만 이동하므로 (i,j)에는 위 (i-1,j) 또는 왼쪽 (i,j-1)칸에 도달하는 경로 수의 합 
+# m,n=1,1 일 경우는 경우의 수 1가지 
+# Time: O(m * n), Space: O(m * n)
 class Solution:
     def uniquePaths(self, m: int, n: int) -> int:
-        #dp
-        # 오른쪽, 아래 방향으로 밖에 이동 못 함 
         path=[[1]*n for _ in range(m) ]
         for i in range(1,m):
             for j in range(1,n):
                 path[i][j]=path[i-1][j]+path[i][j-1]
         return path[m-1][n-1]
-        
