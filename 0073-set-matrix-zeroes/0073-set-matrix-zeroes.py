@@ -2,17 +2,13 @@ class Solution:
     def setZeroes(self, matrix: list[list[int]]) -> None:
         m,n=len(matrix),len(matrix[0])
 
+        rows,cols=set(),set()
         for i in range(m):
             for j in range(n):
-                if matrix[i][j]==0:   
-                    for k in range(n):
-                        if matrix[i][k]!=0:
-                            matrix[i][k]="#"
-                    for r in range(m):                                       # j번 열 표시
-                        if matrix[r][j]!=0:
-                            matrix[r][j]="#"
-
-        for i in range(m):                          # "#"를 0으로
+                if matrix[i][j]==0:
+                    rows.add(i)
+                    cols.add(j)
+        for i in range(m):
             for j in range(n):
-                if matrix[i][j]=="#":
+                if i in rows or j in cols:
                     matrix[i][j]=0
