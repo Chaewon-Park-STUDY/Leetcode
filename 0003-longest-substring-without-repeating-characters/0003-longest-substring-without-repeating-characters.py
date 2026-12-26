@@ -1,6 +1,7 @@
-# 풀이2) dict + 슬라이딩 윈도우 - dp 배열 없이 [left, right] 구간을 중복 없이 유지
-# 중복 글자가 구간 안에 있으면 left를 (마지막 위치 + 1)로, 구간 밖이면 그대로 -> max로 left가 뒤로 가지 않게
-# ex) "abba"의 right=3: a의 마지막 위치 0은 구간 밖이라 left는 2 유지
+# 풀이2) 슬라이딩 윈도우 - [left, right] 구간을 중복 없이 유지하며 right를 한 칸씩 확장
+# s[right]가 이미 나온 글자일 때
+#   구간 안: left를 (중복된 글자의 마지막 위치 + 1)로 옮기기
+#   구간 밖: left 그대로
 # Time: O(n), Space: O(k) - k: 등장하는 글자 종류 수
 class Solution:
     def lengthOfLongestSubstring(self, s: str) -> int:
