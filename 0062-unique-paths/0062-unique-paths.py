@@ -1,11 +1,12 @@
-#팩토리얼
-import math
-
-
-class Solution:
-    def uniquePaths(self, m: int, n: int) -> int:
-        return math.factorial(m + n - 2) // (math.factorial(m - 1) * math.factorial(n - 1))
-
+# 풀이3) 같은 것을 포함하는 순열
+#아래로 m-1번, 오른쪽으로 n-1번, 총 m+n-2번 이동 중 아래로 갈 m-1번을 고르는 경우의 수
+# Time: O(m + n), Space: O(1)
+# import math
+#
+#
+# class Solution:
+#     def uniquePaths(self, m: int, n: int) -> int:
+#         return math.factorial((m - 1) + (n - 1)) // (math.factorial(m - 1) * math.factorial(n - 1))
 
 
 
@@ -15,13 +16,13 @@ class Solution:
 
 # Time: O(m * n), Space: O(n)
 
-# class Solution:
-#     def uniquePaths(self, m: int, n: int) -> int:
-#         path = [1] * n
-#         for i in range(1, m):
-#             for j in range(1, n):
-#                 path[j] = path[j - 1] + path[j]
-#         return path[n - 1]
+class Solution:
+    def uniquePaths(self, m: int, n: int) -> int:
+        path = [1] * n
+        for i in range(1, m):
+            for j in range(1, n):
+                path[j] = path[j - 1] + path[j]
+        return path[n - 1]
 
 
 # 풀이1) DP - path[i][j] = (0,0)에서 (i,j)까지 가는 경로 수
