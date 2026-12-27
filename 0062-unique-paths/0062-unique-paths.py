@@ -22,7 +22,7 @@ class Solution:
         for i in range(1, m):
             for j in range(1, n):
                 path[j] = path[j - 1] + path[j]
-        return path[n - 1]
+        return path[-1]
 
 
 # 풀이1) DP - path[i][j] = (0,0)에서 (i,j)까지 가는 경로 수
