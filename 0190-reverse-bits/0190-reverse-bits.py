@@ -1,7 +1,7 @@
 # 풀이2) 숫자 기준 - 문자열 없이 result를 숫자로 직접 만듦
 # n % 2(나머지)가 n의 마지막 bit, n //= 2로 그 bit를 버림
 # 매 반복마다 result에 2를 곱해 왼쪽으로 한 칸 밀고 꺼낸 bit를 붙임
-# 먼저 붙인 bit일수록 2가 많이 곱해져 맨 왼쪽 자리로 감 -> 순서가 뒤집힘
+# 먼저 붙인 bit일수록 2가 많이 곱해져 맨 왼쪽 자리로 감 -> reverse
 # Time: O(1), Space: O(1)
 class Solution:
     def reverseBits(self, n: int) -> int:
