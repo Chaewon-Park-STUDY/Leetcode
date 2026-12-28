@@ -1,27 +1,19 @@
+
+
+
+# 풀이1) dfs로 n을 2로 나눈 나머지를 순서대로 붙여 reverse binary문자열을 만들고, 
+# 32자리까지 0으로 채운 뒤 십진수로 변환
+# Time: O(1) - 항상 32비트, Space: O(1)
 class Solution:
     def reverseBits(self, n: int) -> int:
-        binary=''
+        binary = ''
 
         def dfs(n):
             nonlocal binary
-            if n//2<1:
-                binary+=str(n)
-                return 
-            if n%2==0:
-                binary+='0'
-            else:
-                binary+='1'
-            dfs(n//2)
+            binary += str(n % 2)
+            if n < 2:
+                return
+            dfs(n // 2)
         dfs(n)
-        original_bit=len(binary)
-        binary+="0"*(32-original_bit) #reverse binary
-        
-        final_num=0
-        for i in range(32):
-            if int(binary[i])==0:
-                continue
-            else:
-                final_num+=2**(31-i)
-        return final_num
-
-        
+        binary += "0" * (32 - len(binary))  # reverse binary
+        return int(binary, 2)
