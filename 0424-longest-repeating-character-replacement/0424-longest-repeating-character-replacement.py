@@ -1,8 +1,8 @@
 # 풀이1) 슬라이딩 윈도우 + 알파벳 26칸 count 배열
 # count_num: 창문 [left, i] 안의 글자별 개수 (i로 들어오면 +1, left로 나가면 -1)
-# 창문 길이 - max(count_num) = 가장 많은 글자로 통일할 때 바꿔야 하는 글자 수
+# 창문 길이 - max(count_num) = 가장 많이 나온 글자로 문자열을 연결할 때  바꿔야 하는 글자 수
 #   k 이하: 가능한 창문 -> 길이로 max_length 갱신
-#   k 초과: left를 한 칸씩 줄이며 다시 k 이하로
+#   k 초과: left를 한 칸씩 줄이며 다시 k 이하로 
 # Time: O(26 * n) = O(n) - max(count_num)이 매번 26칸 확인, Space: O(1) - 26칸 고정
 class Solution:
     def characterReplacement(self, s: str, k: int) -> int:
