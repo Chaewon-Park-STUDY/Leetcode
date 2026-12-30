@@ -14,9 +14,9 @@ from typing import Optional
 #   set이 아닌 dict인 이유: 이미 방문했는지뿐 아니라, 이웃에 연결할 복제본 객체를 꺼내야 해서
 # dfs(node)는 node의 복제본을 돌려줌
 #   1. 이미 복제한 노드면 copies에서 꺼내 바로 반환
-#   2. 처음이면 같은 val로 새 노드를 만들고 copies에 먼저 등록
-#      (먼저 등록해야 1 -> 2 -> 1처럼 되돌아왔을 때 다시 만들지 않고 끝남)
-#   3. 원본의 이웃마다 dfs(이웃)로 이웃의 복제본을 받아 새 노드의 neighbors에 붙임
+#   2. 처음이면 같은 val로 새 노드를 만들고 copies에 먼저 저장
+#      (먼저 저장해야 1 -> 2 -> 1처럼 되돌아왔을 때 다시 만들지 않고 끝남)
+#   3. 원본의 neighbor마다 dfs(neighbor)로 neighbor의 복제본을 받아 새 노드의 neighbors에 붙임
 # Time: O(V + E), Space: O(V)
 class Solution:
     def cloneGraph(self, node: Optional['Node']) -> Optional['Node']:
